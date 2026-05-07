@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    max-width: 1200px;
+    background-color: #e0ebee;
+    font-family:'Franklin Gothic small', 'Arial Narrow', Arial, sans-serif;
+    margin: auto;
+}
+header nav ul{
+    background-color: #fff;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 0px;
+    margin: 0;
+    
+}
+header nav ul li{
+    list-style-type: none;
+    font-size: 1.1rem;
+}
+header section{
+    background:url("../img/hero.jpg") no-repeat;
+    background-size: cover;
+    text-align: center;
+    
+}
+header section div{
+    background-color: #00000096;
+    color: #ffffff;
+    padding: 15% 0;
+    /* max-height: 400px; */
+}
+header section div p{
+    color: #cfcfcf;
+    font-size: 0.8em;
+}
+.fa-location-dot{
+    color: #ffc800;
+    font-size: 2em;
+}
+header section div button{
+    background-color: #00adc8;
+    color: #fff;
+    border: none;
+    padding: 3px 7px;
+    margin-top: 10px;
+    border-radius: 3px;
+}
+main{
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 3px #bfbfbf;
+}
+main h2{
+    text-align: center;
+}
+main section{
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+main section article{
+    text-align: center;
+}
+main section article h3{
+    color: #00adc8;
+    font-weight: 100;
+}
+main section article span{
+    background-color: #ffc800;
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    line-height: 50px;
+    margin: 5px 0;
+}
+main section article p{
+    text-align: left;
+}
+footer{
+    max-width: 600px;
+    background-color: gray;
+    padding: 15px;
+    border-radius: 10px;
+    margin: auto;
+    color: #fff;
+}
+footer section{
+    margin-top: 0%;
+}
+footer form section div{
+    width: 50%;
+}
+
+footer form input ,textarea{
+    width: 100%;
+    outline: none;
+    border: none;
+    padding: 5px;
+    border-radius: 3px;
+    margin-top: 5px;
+}
+textarea{
+    resize: vertical;
+}
+#submitbutton{
+    width: fit-content;
+    color: #fff;
+    background-color: #00adc8;
+    padding: 5px 10px;
+    margin-top: 15px;
+}
